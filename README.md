@@ -19,8 +19,16 @@ Where ```<source_fleet_name>``` is the name of the fleet where the environment v
 ```
 Where ```<source_device_uuid``` is the source device uuid, and ```<destination_device_uuid``` is the destination device uuid
 
+### Comparing envs from device A to B
+```bash
+./balena-compare.sh <deivceA_uuid> <deviceB_uuid>
+```
+
 > [!NOTE]
 > You must be logged in to the Balena CLI with an account that has access to both fleets in order to use this script.
 
 > [!TIP]
 > ```--service='my-service'``` can be used to copy specific variables from a single service or several.
+
+
+
